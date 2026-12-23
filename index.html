@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عيد ميلاد سعيد، رِهام ♡</title>
+<!-- خطوط اختيارية: إن تعذر تحميلها تُستخدم خطوط الجهاز -->
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* ===== الألوان ===== */
+:root{--cream:#fff9f3;--blush:#fbe3e8;--pink:#efb4c3;--rose:#a84f6b;--ink:#66334a;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:linear-gradient(var(--blush),var(--cream) 32rem,var(--cream) 75%,var(--blush));line-height:1.9;text-align:center;overflow-x:hidden}
+h1,h2,.wish{font-family:"Aref Ruqaa","Traditional Arabic",serif}
+section,header,footer{max-width:640px;margin:auto;padding:3.5rem 1.25rem}
+
+/* ===== الترحيب ===== */
+header{min-height:80vh;min-height:80svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.25rem;position:relative}
+h1{font-size:clamp(2.6rem,11vw,4.6rem);line-height:1.6;color:var(--rose)}
+h1 span{display:block}
+header p{max-width:28rem;font-size:1.1rem}
+.deco{position:absolute;color:var(--pink);font-size:1.5rem;pointer-events:none}
+h2{font-size:2rem;color:var(--rose);line-height:1.7}
+
+/* ===== الأزرار ===== */
+.btn{display:inline-block;font:700 1rem Tajawal,Tahoma,sans-serif;color:var(--white);background:var(--rose);border:0;border-radius:99px;padding:.8rem 1.8rem;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+
+/* ===== خانات التقدم: الماضي والحاضر والمستقبل ===== */
+.slots{display:flex;justify-content:center;gap:.75rem;margin:1.5rem 0;list-style:none}
+.slots li{flex:1;max-width:8rem;border:1.5px dashed var(--pink);border-radius:1rem;padding:.4rem;font-size:.9rem}
+.slots li span{display:block;font-size:1.4rem}
+.slots li.current{background:var(--white);border-style:solid}
+.slots li.done{background:var(--blush);border-style:solid}
+
+/* ===== البطاقات ===== */
+.cards{display:flex;justify-content:center;gap:.8rem;margin:1.5rem 0}
+.card{flex:1;max-width:10rem;aspect-ratio:2/3.3;border:0;background:none;perspective:800px;cursor:pointer;font-family:inherit;color:var(--ink);border-radius:999px 999px 1rem 1rem;transition:transform .25s,opacity .4s}
+.card:not(:disabled):hover{transform:translateY(-6px)}
+.card:disabled{cursor:default}
+.card.faded{opacity:.35}
+.inner{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s}
+.card.flipped .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;border-radius:999px 999px 1rem 1rem;-webkit-backface-visibility:hidden;backface-visibility:hidden;box-shadow:0 8px 20px #a84f6b30}
+.face::after{content:"";position:absolute;inset:7px;border:1px solid var(--pink);border-radius:999px 999px .7rem .7rem}
+.back{background:radial-gradient(var(--white) 1.5px,transparent 2px) 0 0/18px 18px,var(--pink);font-size:2.2rem;color:var(--white)}
+.back::before{content:"♡";text-shadow:0 2px 6px var(--rose)}
+.back::after{border-color:var(--white)}
+.front{background:var(--white);transform:rotateY(180deg)}
+.symbol{font-size:clamp(2.4rem,11vw,3.6rem)}
+.name{font-weight:700;font-size:clamp(.9rem,3.8vw,1.15rem)}
+
+/* ===== الرسائل والقراءة النهائية ===== */
+.message,.reading{background:var(--white);border-radius:1.5rem;padding:1.5rem;margin:1.25rem 0;box-shadow:0 8px 30px #a84f6b18}
+.message{animation:appear .5s .5s both}
+.reading article{padding:1rem 0;border-bottom:1px dashed var(--pink)}
+.reading h3{color:var(--rose);font-size:1.1rem}
+.note{font-size:.85rem;opacity:.85;margin-top:1.5rem}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}}
+
+footer{padding-bottom:calc(3rem + env(safe-area-inset-bottom))}
+.wish{font-size:1.4rem;line-height:2.2}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <b class="deco" style="top:8%;right:10%" aria-hidden="true">✿</b>
+  <b class="deco" style="top:16%;left:13%" aria-hidden="true">✦</b>
+  <b class="deco" style="bottom:12%;right:16%" aria-hidden="true">♡</b>
+  <b class="deco" style="bottom:7%;left:11%" aria-hidden="true">❀</b>
+  <h1><span>عيد ميلاد سعيد،</span> رِهام!</h1>
+  <p>إلى صديقتي الأقرب: وجودكِ يجعل الأيام ألطف، وضحكتكِ هدية لكل من يعرفكِ. أتمنى لكِ عامًا رقيقًا مثل قلبكِ، مليئًا بالفرح والطمأنينة والأحلام التي تتحقق.</p>
+  <p>٢٥ كانون الأول ٢٠٢٦ ♡</p>
+  <a class="btn" href="#tarot">اسحبي بطاقاتكِ</a>
+</header>
+
+<main>
+<section id="tarot">
+  <h2>بطاقات عيد ميلادكِ ✨</h2>
+  <p>اختاري ثلاث بطاقات، واحدة تلو الأخرى: للماضي، ثم الحاضر، ثم المستقبل.</p>
+
+  <ol class="slots" id="slots">
+    <li><span>○</span>الماضي</li>
+    <li><span>○</span>الحاضر</li>
+    <li><span>○</span>المستقبل</li>
+  </ol>
+
+  <p id="status" role="status"></p>
+  <div class="cards" id="cards"></div>
+  <div aria-live="polite">
+    <div class="message" id="message" hidden></div>
+  </div>
+  <button class="btn" id="next" type="button" hidden></button>
+
+  <div class="reading" id="reading" tabindex="-1" hidden></div>
+
+  <p><button class="btn" id="reset" type="button" style="margin-top:1rem">إعادة خلط البطاقات</button></p>
+  <p class="note">هذه لعبة للتسلية فقط، وليست تنبؤًا حقيقيًا بالمستقبل. مستقبلكِ تصنعينه أنتِ ♡</p>
+</section>
+</main>
+
+<footer>
+  <p aria-hidden="true">✿ ♡ ✿</p>
+  <p class="wish">أمنيتي لكِ يا رِهام:<br>أن تجدي نفسكِ دائمًا محاطةً بالحب، وأن يمنحكِ كل يوم سببًا جديدًا للابتسام.<br>كل عام وأنتِ بخير، وكل عام وأنتِ صديقتي.</p>
+</footer>
+
+<script>
+// ===== مجموعة البطاقات: عدّلي الرسائل من هنا =====
+const DECK = [
+  {name:"الشمس", symbol:"☀️", text:"فيكِ دفء يضيء المكان قبل أن تتكلمي. دعي نوركِ يلمع، فالفرح يليق بكِ."},
+  {name:"القمر", symbol:"🌙", text:"قلبكِ يعرف الطريق حتى في العتمة. أنصتي إلى أحلامكِ الهادئة، ففيها سحر يشبهكِ."},
+  {name:"النجمة", symbol:"⭐", text:"أنتِ أمنية جميلة تمشي على الأرض. تمسّكي بالأمل، فبريقكِ لا ينطفئ."},
+  {name:"الإمبراطورة", symbol:"🌷", text:"تزهر الأشياء حين تمنحينها من حنانكِ. امنحي نفسكِ الحنان ذاته، فأنتِ تستحقين أن تُدلَّلي."},
+  {name:"التحوّل", symbol:"🦋", text:"كل فصل من حياتكِ يمنحكِ جناحين أجمل. ثقي بنفسكِ وأنتِ تكبرين وتتفتحين."},
+  {name:"عجلة الحظ", symbol:"💫", text:"للأيام مفاجآت لطيفة، فافتحي لها قلبكِ. لعل أجمل الصدف تعرف عنوانكِ."}
+];
+const TIMES = ["الماضي","الحاضر","المستقبل"];
+
+const $ = id => document.getElementById(id);
+let deck = [];    // البطاقات المتبقية
+let chosen = [];  // البطاقات المسحوبة
+let timer;
+
+// خلط فيشر–ييتس
+function shuffle(list){
+  for(let i = list.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  return list;
+}
+
+function newGame(){
+  clearTimeout(timer);
+  deck = shuffle([...DECK]);
+  chosen = [];
+  $("reading").hidden = true;
+  deal();
+}
+
+// عرض ثلاث بطاقات مقلوبة من المتبقي
+function deal(){
+  shuffle(deck);
+  $("message").hidden = true;
+  $("next").hidden = true;
+  $("cards").hidden = false;
+  $("cards").replaceChildren(...deck.slice(0, 3).map((card, i) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "card";
+    button.setAttribute("aria-label", "بطاقة مقلوبة رقم " + (i + 1));
+    button.innerHTML = '<span class="inner"><span class="face back"></span><span class="face front"></span></span>';
+    button.onclick = () => pick(button, card);
+    return button;
+  }));
+  $("status").textContent = "اختاري بطاقة " + TIMES[chosen.length];
+  updateSlots();
+}
+
+function pick(button, card){
+  // تعطيل كل البطاقات يمنع الاختيار مرتين
+  document.querySelectorAll(".card").forEach(c => {
+    c.disabled = true;
+    if(c !== button) c.classList.add("faded");
+  });
+  button.querySelector(".front").innerHTML =
+    `<span class="symbol">${card.symbol}</span><span class="name">${card.name}</span>`;
+  button.setAttribute("aria-label", card.name);
+  button.classList.add("flipped");
+
+  const time = TIMES[chosen.length];
+  chosen.push(card);
+  deck.splice(deck.indexOf(card), 1); // لا تعود البطاقة المسحوبة
+  updateSlots();
+
+  $("status").textContent = "بطاقة " + time;
+  $("message").innerHTML = `<h3>${card.symbol} ${card.name}</h3><p>${card.text}</p>`;
+  $("message").hidden = false;
+
+  // مهلة قصيرة حتى تكتمل حركة القلب
+  timer = setTimeout(() => {
+    $("next").textContent = chosen.length < 3 ? "البطاقة التالية" : "اكشفي قراءتكِ";
+    $("next").hidden = false;
+  }, 900);
+}
+
+function updateSlots(){
+  [...$("slots").children].forEach((slot, i) => {
+    slot.className = chosen[i] ? "done" : i === chosen.length ? "current" : "";
+    slot.firstElementChild.textContent = chosen[i] ? chosen[i].symbol : "○";
+  });
+}
+
+function showReading(){
+  $("cards").hidden = $("message").hidden = $("next").hidden = true;
+  $("status").textContent = "اكتملت بطاقاتكِ الثلاث ♡";
+  $("reading").innerHTML = "<h2>قراءتكِ يا رِهام</h2>" +
+    chosen.map((c, i) => `<article><h3>${TIMES[i]}: ${c.name} ${c.symbol}</h3><p>${c.text}</p></article>`).join("") +
+    "<p><br>عيد ميلاد سعيد، وليكن القادم أحلى ✨</p>";
+  $("reading").hidden = false;
+  $("reading").focus();
+}
+
+$("next").onclick = () => chosen.length < 3 ? deal() : showReading();
+$("reset").onclick = newGame;
+newGame();
+</script>
+</body>
+</html>
